@@ -1,0 +1,501 @@
+user_id,movie_title,rating,timestamp
+user_4,Avengers,5,1770480063
+user_12,Interstellar,3,1770551246
+user_49,The Matrix,4,1770561230
+user_7,Joker,1,1770430910
+user_20,Interstellar,1,1770542763
+user_28,Avatar,3,1770370276
+user_31,Avengers,2,1770328557
+user_32,Interstellar,5,1770336958
+user_26,The Dark Knight,5,1770412207
+user_21,Shawshank Redemption,1,1770499124
+user_28,Titanic,5,1770322416
+user_18,Avatar,5,1770314792
+user_49,Gladiator,4,1770470076
+user_50,Avengers,3,1770415050
+user_14,Titanic,1,1770484340
+user_28,Joker,2,1770291971
+user_35,Shawshank Redemption,3,1770384108
+user_46,Shawshank Redemption,1,1770279228
+user_10,Joker,1,1770518266
+user_42,Shawshank Redemption,3,1770491093
+user_14,Inception,4,1770559222
+user_16,Forrest Gump,4,1770330088
+user_27,Inception,1,1770456724
+user_13,Avengers,3,1770548604
+user_17,Joker,2,1770555945
+user_38,Avatar,3,1770563532
+user_28,Joker,4,1770409378
+user_39,Shawshank Redemption,2,1770381666
+user_8,Forrest Gump,1,1770436662
+user_47,Joker,2,1770335094
+user_8,Inception,3,1770326307
+user_41,Parasite,2,1770515179
+user_50,Joker,2,1770333339
+user_37,Avengers,4,1770495718
+user_1,The Dark Knight,5,1770518564
+user_41,Shawshank Redemption,5,1770474661
+user_41,Forrest Gump,3,1770490958
+user_26,Forrest Gump,1,1770272267
+user_49,Gladiator,5,1770502408
+user_19,Titanic,2,1770309967
+user_15,Forrest Gump,5,1770286080
+user_28,Forrest Gump,5,1770303410
+user_17,Titanic,4,1770304107
+user_40,Inception,1,1770286124
+user_18,Gladiator,3,1770267136
+user_49,Interstellar,1,1770412852
+user_28,Inception,3,1770559202
+user_36,Avatar,3,1770268239
+user_25,The Matrix,5,1770429277
+user_50,Shawshank Redemption,2,1770288087
+user_38,The Matrix,3,1770526602
+user_35,Interstellar,3,1770317604
+user_40,Forrest Gump,1,1770340241
+user_2,Inception,2,1770322353
+user_44,Avengers,2,1770381562
+user_32,Inception,3,1770424708
+user_6,Forrest Gump,5,1770290916
+user_15,Parasite,5,1770288059
+user_12,The Matrix,5,1770435032
+user_31,Titanic,1,1770552112
+user_32,Inception,4,1770530716
+user_27,Joker,1,1770425957
+user_13,Forrest Gump,2,1770520918
+user_36,Shawshank Redemption,5,1770479378
+user_30,Gladiator,3,1770455651
+user_19,Gladiator,1,1770351151
+user_19,Shawshank Redemption,3,1770474957
+user_32,Shawshank Redemption,1,1770361181
+user_23,Avengers,1,1770304034
+user_34,Avengers,5,1770429372
+user_27,Forrest Gump,3,1770294186
+user_41,Gladiator,2,1770267562
+user_39,Gladiator,1,1770350393
+user_4,The Dark Knight,2,1770545297
+user_20,Interstellar,3,1770419986
+user_31,Avengers,4,1770455457
+user_27,Gladiator,2,1770534077
+user_33,Avengers,5,1770339176
+user_20,Shawshank Redemption,4,1770548361
+user_16,The Dark Knight,5,1770527362
+user_34,Titanic,4,1770457102
+user_12,Avengers,2,1770345437
+user_34,Avengers,3,1770444701
+user_6,Interstellar,1,1770475600
+user_37,Gladiator,2,1770474899
+user_2,Avengers,1,1770333907
+user_31,Titanic,4,1770360309
+user_22,Interstellar,4,1770367220
+user_6,Avatar,1,1770306325
+user_32,Forrest Gump,4,1770520526
+user_21,Inception,3,1770354076
+user_22,The Dark Knight,2,1770292827
+user_28,The Matrix,5,1770371394
+user_30,Avatar,2,1770318292
+user_38,The Matrix,5,1770471854
+user_15,Titanic,3,1770416015
+user_46,Titanic,4,1770452655
+user_35,Titanic,3,1770462541
+user_34,Avatar,5,1770432132
+user_26,Parasite,5,1770308497
+user_17,Interstellar,3,1770270463
+user_18,Parasite,2,1770463090
+user_50,Inception,2,1770386099
+user_44,The Dark Knight,1,1770294676
+user_14,Interstellar,3,1770276910
+user_29,Shawshank Redemption,5,1770445881
+user_4,Interstellar,2,1770282045
+user_41,Gladiator,5,1770512254
+user_11,Avatar,2,1770483764
+user_2,Interstellar,2,1770419553
+user_49,Inception,3,1770440061
+user_26,Gladiator,3,1770277409
+user_4,The Matrix,1,1770434358
+user_35,Inception,3,1770465308
+user_50,Joker,2,1770431047
+user_5,Shawshank Redemption,4,1770365348
+user_38,Forrest Gump,5,1770499041
+user_5,Gladiator,3,1770323381
+user_30,Forrest Gump,5,1770337841
+user_31,Titanic,4,1770472502
+user_34,Inception,2,1770555964
+user_27,Gladiator,2,1770400989
+user_15,Avatar,1,1770498787
+user_16,Avatar,3,1770301348
+user_6,Shawshank Redemption,5,1770333390
+user_20,Avengers,4,1770341025
+user_41,Titanic,4,1770303465
+user_10,The Dark Knight,4,1770519530
+user_31,Joker,4,1770438300
+user_21,Joker,3,1770405025
+user_44,Forrest Gump,5,1770278098
+user_38,Inception,5,1770358853
+user_38,Forrest Gump,4,1770329876
+user_40,Shawshank Redemption,1,1770420948
+user_39,Joker,5,1770495333
+user_27,Avatar,4,1770520518
+user_46,Parasite,2,1770473428
+user_7,Parasite,2,1770388594
+user_4,The Matrix,5,1770488549
+user_28,Interstellar,4,1770464982
+user_11,Avatar,5,1770554200
+user_43,Inception,3,1770314210
+user_44,Joker,4,1770374069
+user_2,Avatar,1,1770472636
+user_17,Forrest Gump,2,1770376466
+user_31,Parasite,1,1770532372
+user_9,Avengers,3,1770520829
+user_37,Interstellar,1,1770332692
+user_49,Shawshank Redemption,1,1770410929
+user_7,Gladiator,2,1770461802
+user_14,Shawshank Redemption,4,1770344577
+user_7,Gladiator,3,1770375826
+user_23,The Matrix,1,1770345962
+user_42,Parasite,2,1770298601
+user_13,Titanic,2,1770358305
+user_20,The Dark Knight,3,1770380376
+user_41,Inception,3,1770437740
+user_47,The Matrix,5,1770565500
+user_29,The Matrix,4,1770268869
+user_46,Parasite,3,1770375204
+user_18,Joker,1,1770274780
+user_47,Shawshank Redemption,4,1770332781
+user_9,Parasite,3,1770471189
+user_41,The Matrix,1,1770334153
+user_30,Avengers,1,1770325995
+user_7,Inception,4,1770382966
+user_42,Avatar,5,1770274034
+user_2,Gladiator,3,1770386656
+user_9,Shawshank Redemption,5,1770451259
+user_1,The Matrix,1,1770408300
+user_9,Avengers,4,1770526092
+user_41,The Matrix,2,1770366880
+user_11,Joker,5,1770296525
+user_47,Avatar,2,1770522747
+user_4,Avengers,5,1770382581
+user_47,Avengers,1,1770483287
+user_22,Joker,4,1770430657
+user_15,Interstellar,3,1770563297
+user_8,Interstellar,4,1770539684
+user_37,Gladiator,4,1770424783
+user_49,Inception,3,1770407572
+user_44,Shawshank Redemption,5,1770471550
+user_18,Avatar,1,1770477955
+user_14,Titanic,4,1770365622
+user_4,Parasite,5,1770422950
+user_40,Joker,1,1770507489
+user_23,Shawshank Redemption,1,1770350205
+user_34,Parasite,5,1770432175
+user_39,Parasite,4,1770535327
+user_10,Gladiator,4,1770395211
+user_14,Avengers,4,1770273748
+user_14,The Matrix,2,1770326661
+user_43,Forrest Gump,5,1770442728
+user_46,The Matrix,1,1770552644
+user_37,Forrest Gump,1,1770301230
+user_44,The Dark Knight,3,1770428838
+user_44,Shawshank Redemption,1,1770553717
+user_45,Avengers,5,1770281812
+user_48,Inception,2,1770332993
+user_23,Inception,1,1770556245
+user_14,Titanic,1,1770364338
+user_7,Joker,5,1770333683
+user_6,Shawshank Redemption,2,1770337094
+user_26,The Matrix,4,1770418210
+user_6,Inception,3,1770400280
+user_38,Avengers,4,1770557506
+user_26,Inception,4,1770296176
+user_41,Gladiator,2,1770328985
+user_6,The Dark Knight,1,1770552394
+user_7,Avengers,4,1770288563
+user_44,Forrest Gump,5,1770564048
+user_36,Avatar,5,1770330912
+user_19,The Dark Knight,1,1770526058
+user_44,Shawshank Redemption,4,1770499953
+user_50,The Matrix,1,1770296970
+user_25,Avengers,4,1770302374
+user_21,Avatar,2,1770382395
+user_40,Forrest Gump,3,1770276879
+user_3,Shawshank Redemption,1,1770296461
+user_44,Avatar,3,1770543882
+user_37,The Matrix,1,1770381317
+user_8,Parasite,3,1770458562
+user_31,Avengers,2,1770506715
+user_50,Shawshank Redemption,2,1770553836
+user_8,Joker,3,1770444071
+user_50,Forrest Gump,1,1770445572
+user_25,Forrest Gump,3,1770480291
+user_31,Joker,5,1770265604
+user_46,Shawshank Redemption,5,1770353248
+user_40,The Dark Knight,5,1770377987
+user_34,The Dark Knight,2,1770350342
+user_11,Forrest Gump,1,1770542004
+user_4,Shawshank Redemption,5,1770346688
+user_17,Joker,1,1770494080
+user_16,Inception,2,1770519803
+user_27,Interstellar,2,1770472929
+user_40,Inception,5,1770522689
+user_1,Interstellar,4,1770518529
+user_20,Parasite,4,1770539210
+user_45,Parasite,5,1770270172
+user_14,Avatar,2,1770336056
+user_14,Forrest Gump,4,1770300650
+user_25,Forrest Gump,2,1770415194
+user_30,Avengers,3,1770402907
+user_17,Joker,5,1770353140
+user_35,Inception,2,1770366920
+user_14,The Matrix,5,1770484510
+user_45,The Dark Knight,3,1770455758
+user_29,The Dark Knight,4,1770501597
+user_50,Interstellar,1,1770295023
+user_21,The Matrix,2,1770316195
+user_41,Parasite,1,1770547292
+user_6,Avatar,4,1770426012
+user_49,Parasite,4,1770537470
+user_21,Inception,1,1770555726
+user_40,Avengers,2,1770553974
+user_8,Titanic,2,1770562781
+user_8,Parasite,4,1770519902
+user_4,Joker,5,1770477623
+user_6,Titanic,1,1770384278
+user_3,Forrest Gump,2,1770320999
+user_50,Avatar,4,1770477504
+user_29,Parasite,4,1770558438
+user_42,Avengers,5,1770511212
+user_27,Forrest Gump,3,1770348960
+user_47,Forrest Gump,4,1770484645
+user_16,The Dark Knight,4,1770266011
+user_36,Parasite,1,1770373900
+user_28,Avatar,3,1770305174
+user_49,Titanic,1,1770433263
+user_12,The Matrix,1,1770311969
+user_34,Parasite,2,1770546706
+user_15,The Matrix,1,1770478027
+user_16,Titanic,5,1770512254
+user_9,Avatar,4,1770515701
+user_12,Joker,4,1770492185
+user_28,Forrest Gump,1,1770334519
+user_26,Joker,1,1770553097
+user_30,Avatar,3,1770456485
+user_47,Forrest Gump,4,1770541438
+user_20,The Matrix,1,1770412495
+user_49,Avengers,2,1770293511
+user_35,Parasite,5,1770297415
+user_5,Gladiator,1,1770488816
+user_47,The Dark Knight,5,1770312368
+user_13,The Dark Knight,2,1770464237
+user_48,Gladiator,2,1770334934
+user_4,Titanic,2,1770536362
+user_9,Joker,2,1770544110
+user_3,Avengers,4,1770438780
+user_43,Titanic,2,1770382788
+user_27,Avatar,2,1770529428
+user_37,Forrest Gump,2,1770453944
+user_35,Gladiator,2,1770562877
+user_12,Titanic,1,1770544037
+user_36,Avatar,1,1770400469
+user_21,Avengers,2,1770306921
+user_17,Avatar,3,1770541600
+user_12,The Matrix,4,1770374426
+user_46,Avengers,4,1770512122
+user_43,Interstellar,3,1770494949
+user_49,Forrest Gump,1,1770440884
+user_17,Avengers,3,1770429690
+user_33,Forrest Gump,4,1770553184
+user_27,The Matrix,1,1770286194
+user_39,Joker,3,1770508989
+user_48,Titanic,2,1770450034
+user_37,The Dark Knight,3,1770439285
+user_35,Interstellar,3,1770439968
+user_33,Gladiator,2,1770367807
+user_45,Avengers,3,1770403236
+user_11,Avengers,1,1770338839
+user_43,Gladiator,4,1770330397
+user_50,Shawshank Redemption,1,1770378629
+user_20,The Dark Knight,1,1770375050
+user_11,Interstellar,4,1770504506
+user_44,The Matrix,1,1770474583
+user_7,Parasite,1,1770505101
+user_23,Avengers,5,1770300167
+user_25,Joker,3,1770535293
+user_20,The Matrix,2,1770386368
+user_7,Joker,5,1770340039
+user_31,Parasite,5,1770394945
+user_13,The Matrix,2,1770555244
+user_17,The Dark Knight,1,1770309446
+user_22,The Dark Knight,3,1770408664
+user_42,Interstellar,2,1770390476
+user_23,Avengers,1,1770535632
+user_30,Forrest Gump,5,1770492083
+user_24,Avatar,3,1770519927
+user_22,Gladiator,5,1770353243
+user_23,Avatar,5,1770512116
+user_9,The Matrix,2,1770517221
+user_43,The Matrix,5,1770416913
+user_21,Forrest Gump,1,1770351294
+user_28,Gladiator,4,1770465273
+user_48,Inception,5,1770270418
+user_28,Joker,1,1770274861
+user_44,Avatar,5,1770513758
+user_28,The Dark Knight,5,1770288494
+user_4,Inception,4,1770364377
+user_12,Inception,2,1770549107
+user_44,Gladiator,3,1770315737
+user_3,Gladiator,1,1770313901
+user_12,Parasite,2,1770527439
+user_19,Inception,4,1770273293
+user_25,Shawshank Redemption,2,1770474370
+user_14,Joker,5,1770458307
+user_10,Forrest Gump,4,1770327762
+user_28,Avatar,2,1770502179
+user_10,Inception,5,1770452650
+user_2,The Matrix,5,1770557843
+user_10,Avatar,2,1770304442
+user_9,The Dark Knight,5,1770361603
+user_49,Avengers,1,1770386864
+user_17,Joker,2,1770546689
+user_35,Inception,1,1770468906
+user_1,Parasite,4,1770402229
+user_18,Forrest Gump,1,1770547505
+user_18,The Matrix,4,1770558673
+user_50,Titanic,3,1770559610
+user_7,Titanic,3,1770473954
+user_29,Gladiator,5,1770475530
+user_39,Avatar,5,1770278751
+user_17,Interstellar,4,1770308028
+user_49,The Dark Knight,4,1770314309
+user_50,Forrest Gump,5,1770471239
+user_15,Interstellar,3,1770376011
+user_25,Parasite,1,1770481204
+user_44,Shawshank Redemption,5,1770429117
+user_33,Avengers,2,1770443179
+user_13,Forrest Gump,2,1770410181
+user_14,The Dark Knight,3,1770411944
+user_18,The Matrix,2,1770500889
+user_19,Titanic,1,1770343842
+user_46,Shawshank Redemption,5,1770495522
+user_28,The Matrix,3,1770282183
+user_28,Forrest Gump,5,1770332105
+user_42,The Dark Knight,3,1770354538
+user_19,Forrest Gump,3,1770355715
+user_50,Inception,3,1770331950
+user_6,The Matrix,5,1770378400
+user_13,Titanic,4,1770308559
+user_30,Forrest Gump,3,1770351627
+user_13,Joker,2,1770537335
+user_13,Inception,3,1770434139
+user_15,Joker,2,1770383767
+user_9,Joker,5,1770295983
+user_14,Joker,1,1770318606
+user_21,Interstellar,5,1770275106
+user_46,Parasite,4,1770321341
+user_35,Interstellar,5,1770273960
+user_41,Joker,4,1770408801
+user_38,The Dark Knight,5,1770509581
+user_36,Avatar,2,1770441327
+user_46,The Matrix,4,1770419361
+user_44,Joker,4,1770409181
+user_36,Joker,4,1770533605
+user_43,Avatar,2,1770464306
+user_7,Avengers,4,1770487587
+user_13,Forrest Gump,3,1770462831
+user_39,Parasite,3,1770543612
+user_32,Parasite,3,1770444232
+user_39,Avatar,5,1770489774
+user_14,Titanic,3,1770274545
+user_35,Avengers,2,1770286947
+user_33,Forrest Gump,3,1770494582
+user_43,Joker,1,1770543949
+user_35,Parasite,3,1770306056
+user_27,The Dark Knight,1,1770459674
+user_30,Interstellar,3,1770300744
+user_31,The Matrix,2,1770380907
+user_1,Titanic,1,1770265852
+user_29,Titanic,2,1770290395
+user_18,The Dark Knight,3,1770286719
+user_41,Avengers,3,1770281631
+user_17,The Dark Knight,1,1770543307
+user_25,The Dark Knight,3,1770434350
+user_25,Gladiator,1,1770492129
+user_23,Inception,2,1770461086
+user_19,Inception,5,1770546343
+user_12,Shawshank Redemption,1,1770449458
+user_29,Interstellar,5,1770274500
+user_50,Parasite,4,1770485378
+user_16,Shawshank Redemption,3,1770512219
+user_17,Titanic,5,1770425208
+user_43,The Matrix,1,1770405961
+user_28,Forrest Gump,5,1770434512
+user_30,Avatar,3,1770460377
+user_12,The Dark Knight,3,1770533176
+user_1,Joker,2,1770288422
+user_15,The Dark Knight,2,1770265769
+user_22,Gladiator,2,1770308178
+user_25,The Dark Knight,1,1770514359
+user_2,Avatar,5,1770422950
+user_10,Avatar,4,1770477055
+user_26,Interstellar,5,1770491602
+user_45,Titanic,4,1770350154
+user_30,Forrest Gump,3,1770341756
+user_50,The Dark Knight,4,1770442202
+user_27,The Matrix,5,1770462160
+user_25,Avatar,4,1770390349
+user_4,Forrest Gump,4,1770395738
+user_35,Interstellar,2,1770561439
+user_45,Forrest Gump,4,1770514787
+user_48,The Dark Knight,5,1770394275
+user_39,Forrest Gump,5,1770279825
+user_25,Avatar,1,1770561661
+user_46,The Dark Knight,1,1770404408
+user_10,Gladiator,4,1770298109
+user_23,Titanic,2,1770433397
+user_46,Avengers,1,1770397465
+user_26,Joker,1,1770534401
+user_44,Gladiator,2,1770413184
+user_18,The Dark Knight,5,1770516741
+user_29,Interstellar,3,1770544875
+user_24,Gladiator,4,1770306706
+user_27,Titanic,2,1770474710
+user_14,Parasite,1,1770448899
+user_6,Forrest Gump,5,1770431667
+user_9,Interstellar,2,1770438597
+user_9,Forrest Gump,2,1770476114
+user_22,Gladiator,5,1770416461
+user_1,Parasite,5,1770509771
+user_12,Parasite,2,1770481100
+user_22,Forrest Gump,3,1770563151
+user_45,Forrest Gump,4,1770268477
+user_15,Avatar,3,1770500110
+user_46,Joker,3,1770360353
+user_42,Avatar,1,1770277803
+user_24,Interstellar,1,1770428429
+user_8,Parasite,1,1770286873
+user_45,Avengers,1,1770302576
+user_2,The Matrix,1,1770278406
+user_46,Gladiator,3,1770299239
+user_34,Avatar,3,1770416392
+user_33,Joker,4,1770471568
+user_20,Interstellar,3,1770345802
+user_1,Inception,2,1770405466
+user_49,The Dark Knight,3,1770506222
+user_38,Interstellar,3,1770525033
+user_34,Shawshank Redemption,2,1770397193
+user_46,Avengers,3,1770291644
+user_47,Avatar,2,1770413257
+user_11,Joker,5,1770463981
+user_18,Gladiator,1,1770473323
+user_31,Titanic,3,1770293930
+user_42,The Dark Knight,3,1770486160
+user_26,Avatar,1,1770406926
+user_11,Joker,5,1770559213
+user_7,Forrest Gump,4,1770318434
+user_47,Avatar,1,1770353783
+user_12,Titanic,1,1770421600
+user_6,Joker,4,1770279242
+user_17,Avengers,3,1770293703
+user_8,Gladiator,4,1770304068
+user_26,Inception,1,1770277005
+user_37,The Matrix,3,1770441126
+user_28,The Dark Knight,3,1770326227
+user_12,Inception,5,1770326349

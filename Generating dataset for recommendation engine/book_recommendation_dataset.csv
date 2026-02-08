@@ -1,0 +1,401 @@
+user_id,book_title,rating,timestamp
+user_36,Ikigai,2,1770365008
+user_37,Atomic Habits,3,1770521326
+user_36,Harry Potter,5,1770516250
+user_35,Ikigai,4,1770509041
+user_35,Zero to One,4,1770428593
+user_22,To Kill a Mockingbird,2,1770465748
+user_16,The Psychology of Money,4,1770350906
+user_7,Atomic Habits,3,1770371010
+user_15,Atomic Habits,3,1770521738
+user_15,Harry Potter,1,1770524350
+user_13,Atomic Habits,4,1770420658
+user_30,Think and Grow Rich,2,1770399955
+user_29,Atomic Habits,2,1770462770
+user_10,The Psychology of Money,5,1770442581
+user_24,Zero to One,1,1770477211
+user_9,Think and Grow Rich,2,1770468671
+user_35,To Kill a Mockingbird,1,1770411477
+user_16,Rich Dad Poor Dad,3,1770466813
+user_17,Harry Potter,1,1770427027
+user_28,Rich Dad Poor Dad,2,1770407980
+user_24,Zero to One,2,1770411006
+user_37,Zero to One,5,1770472084
+user_16,The Psychology of Money,2,1770513744
+user_13,The Hobbit,4,1770481565
+user_23,Harry Potter,4,1770349038
+user_34,1984,3,1770448324
+user_17,Think and Grow Rich,1,1770368259
+user_22,Ikigai,3,1770381723
+user_8,Deep Work,2,1770537473
+user_14,Deep Work,4,1770427269
+user_29,Think and Grow Rich,1,1770354797
+user_14,Rich Dad Poor Dad,5,1770443792
+user_29,1984,5,1770383332
+user_15,Think and Grow Rich,2,1770463568
+user_1,Rich Dad Poor Dad,1,1770391409
+user_18,The Alchemist,3,1770526202
+user_14,The Alchemist,3,1770513034
+user_35,The Hobbit,3,1770435386
+user_31,Zero to One,1,1770450696
+user_35,The Psychology of Money,3,1770417919
+user_9,1984,2,1770388217
+user_7,Rich Dad Poor Dad,4,1770516119
+user_32,Think and Grow Rich,4,1770491387
+user_15,Rich Dad Poor Dad,3,1770413879
+user_40,To Kill a Mockingbird,5,1770454578
+user_31,Harry Potter,1,1770491004
+user_2,To Kill a Mockingbird,1,1770489190
+user_21,Zero to One,2,1770413010
+user_28,The Alchemist,4,1770517655
+user_35,To Kill a Mockingbird,3,1770398222
+user_30,The Alchemist,4,1770495250
+user_7,Deep Work,1,1770524692
+user_12,Ikigai,4,1770475803
+user_2,Ikigai,5,1770418832
+user_15,Ikigai,4,1770534391
+user_2,Ikigai,5,1770533505
+user_3,1984,2,1770406328
+user_8,Think and Grow Rich,3,1770405320
+user_31,The Hobbit,2,1770527786
+user_1,Think and Grow Rich,2,1770449583
+user_29,Think and Grow Rich,3,1770539577
+user_10,Harry Potter,5,1770411589
+user_2,Harry Potter,4,1770358718
+user_2,Rich Dad Poor Dad,4,1770407162
+user_21,Harry Potter,1,1770514148
+user_3,The Psychology of Money,4,1770351840
+user_17,The Psychology of Money,3,1770518868
+user_2,The Hobbit,5,1770366972
+user_29,To Kill a Mockingbird,1,1770484565
+user_22,Harry Potter,1,1770363281
+user_15,Think and Grow Rich,1,1770449057
+user_23,To Kill a Mockingbird,5,1770539883
+user_27,The Psychology of Money,2,1770538261
+user_23,Rich Dad Poor Dad,5,1770502272
+user_20,Ikigai,3,1770342542
+user_35,Deep Work,3,1770510037
+user_7,The Alchemist,4,1770352716
+user_3,Think and Grow Rich,5,1770389908
+user_5,Rich Dad Poor Dad,4,1770538481
+user_30,Atomic Habits,3,1770477964
+user_9,Zero to One,5,1770439552
+user_37,Think and Grow Rich,1,1770379501
+user_33,Atomic Habits,3,1770516462
+user_5,Harry Potter,5,1770353571
+user_22,Deep Work,5,1770408997
+user_6,Think and Grow Rich,2,1770387378
+user_19,Harry Potter,2,1770356149
+user_36,Deep Work,4,1770491245
+user_28,Zero to One,2,1770464211
+user_37,To Kill a Mockingbird,5,1770369416
+user_2,Rich Dad Poor Dad,1,1770345435
+user_30,Rich Dad Poor Dad,2,1770460670
+user_18,The Alchemist,4,1770476750
+user_30,Think and Grow Rich,4,1770418861
+user_19,Harry Potter,4,1770405424
+user_37,Zero to One,4,1770360212
+user_40,Atomic Habits,1,1770452393
+user_27,The Hobbit,3,1770501408
+user_26,Think and Grow Rich,4,1770357893
+user_26,Rich Dad Poor Dad,1,1770398933
+user_13,Think and Grow Rich,4,1770363150
+user_5,To Kill a Mockingbird,4,1770456537
+user_30,Harry Potter,2,1770521352
+user_23,To Kill a Mockingbird,1,1770348843
+user_21,To Kill a Mockingbird,2,1770403987
+user_16,Zero to One,3,1770451978
+user_6,1984,5,1770468672
+user_11,Rich Dad Poor Dad,2,1770471452
+user_1,Ikigai,1,1770434997
+user_39,Atomic Habits,2,1770378365
+user_19,Think and Grow Rich,4,1770504173
+user_37,Rich Dad Poor Dad,1,1770489825
+user_3,Harry Potter,5,1770468740
+user_27,The Alchemist,5,1770537518
+user_3,Ikigai,2,1770386251
+user_33,To Kill a Mockingbird,5,1770508450
+user_9,Ikigai,3,1770385170
+user_6,Atomic Habits,2,1770404624
+user_26,Think and Grow Rich,3,1770526121
+user_37,1984,3,1770394883
+user_34,To Kill a Mockingbird,3,1770395489
+user_33,The Hobbit,5,1770472934
+user_26,Rich Dad Poor Dad,5,1770530741
+user_18,Rich Dad Poor Dad,2,1770526514
+user_31,1984,2,1770412832
+user_7,The Alchemist,3,1770508306
+user_8,Rich Dad Poor Dad,4,1770506805
+user_9,Ikigai,1,1770389441
+user_14,Think and Grow Rich,4,1770396844
+user_24,Harry Potter,5,1770500558
+user_29,Atomic Habits,3,1770467581
+user_6,Ikigai,3,1770428612
+user_37,Deep Work,1,1770501218
+user_39,To Kill a Mockingbird,5,1770504756
+user_35,The Psychology of Money,3,1770422262
+user_27,1984,4,1770357504
+user_40,1984,4,1770517633
+user_9,1984,5,1770539092
+user_19,Harry Potter,5,1770344186
+user_4,The Psychology of Money,1,1770401840
+user_18,Ikigai,5,1770528610
+user_24,Zero to One,3,1770441094
+user_25,1984,1,1770530448
+user_7,Deep Work,2,1770425135
+user_18,The Psychology of Money,5,1770520918
+user_38,1984,1,1770507485
+user_4,Rich Dad Poor Dad,2,1770369094
+user_6,The Hobbit,5,1770500678
+user_29,Rich Dad Poor Dad,2,1770535784
+user_16,The Alchemist,1,1770369874
+user_40,The Alchemist,1,1770463110
+user_35,To Kill a Mockingbird,1,1770366839
+user_32,1984,2,1770510584
+user_38,1984,5,1770416387
+user_5,Harry Potter,1,1770493723
+user_30,1984,3,1770366847
+user_2,Deep Work,5,1770449467
+user_32,Deep Work,1,1770422955
+user_22,The Alchemist,2,1770405507
+user_1,Rich Dad Poor Dad,4,1770394784
+user_38,Ikigai,2,1770483455
+user_35,The Alchemist,5,1770419487
+user_1,Ikigai,2,1770385076
+user_5,The Hobbit,4,1770392373
+user_20,Harry Potter,2,1770392513
+user_21,The Alchemist,3,1770478634
+user_30,The Hobbit,3,1770493765
+user_20,The Alchemist,1,1770475628
+user_26,Ikigai,1,1770397671
+user_26,The Alchemist,4,1770488170
+user_29,1984,4,1770516134
+user_13,Zero to One,4,1770517228
+user_30,Rich Dad Poor Dad,5,1770487557
+user_38,The Psychology of Money,4,1770402935
+user_4,Harry Potter,5,1770489055
+user_25,Zero to One,4,1770398740
+user_8,The Psychology of Money,5,1770469538
+user_36,Deep Work,3,1770428042
+user_26,Zero to One,4,1770500138
+user_19,The Hobbit,1,1770498630
+user_15,Atomic Habits,2,1770425684
+user_17,The Hobbit,3,1770350625
+user_7,Zero to One,2,1770509114
+user_19,Atomic Habits,3,1770481240
+user_38,The Psychology of Money,2,1770501084
+user_7,Deep Work,1,1770504558
+user_40,The Psychology of Money,5,1770523283
+user_24,Harry Potter,1,1770448799
+user_5,To Kill a Mockingbird,1,1770468393
+user_21,Ikigai,4,1770411283
+user_1,Think and Grow Rich,3,1770437945
+user_23,The Hobbit,2,1770539979
+user_13,Rich Dad Poor Dad,2,1770401746
+user_20,The Alchemist,2,1770528508
+user_15,Atomic Habits,4,1770470122
+user_2,Atomic Habits,1,1770420951
+user_18,The Alchemist,2,1770435401
+user_33,Deep Work,5,1770414956
+user_4,Ikigai,5,1770516775
+user_29,Zero to One,1,1770514089
+user_6,The Alchemist,3,1770506340
+user_10,Harry Potter,3,1770484267
+user_29,Zero to One,4,1770430443
+user_20,The Hobbit,3,1770438166
+user_16,Atomic Habits,3,1770405956
+user_27,To Kill a Mockingbird,4,1770517938
+user_36,Ikigai,5,1770385716
+user_36,Zero to One,4,1770348994
+user_32,Rich Dad Poor Dad,1,1770491034
+user_4,Harry Potter,1,1770406090
+user_32,Zero to One,5,1770354142
+user_14,Atomic Habits,2,1770426634
+user_29,To Kill a Mockingbird,2,1770527205
+user_6,Think and Grow Rich,5,1770433608
+user_17,Zero to One,4,1770352293
+user_1,The Hobbit,4,1770535667
+user_4,Ikigai,5,1770523647
+user_21,Think and Grow Rich,4,1770347356
+user_23,Harry Potter,4,1770367986
+user_29,The Psychology of Money,3,1770537716
+user_40,The Hobbit,5,1770525835
+user_3,The Alchemist,4,1770396403
+user_20,The Psychology of Money,3,1770459963
+user_5,Rich Dad Poor Dad,4,1770528698
+user_28,Atomic Habits,4,1770451111
+user_3,Zero to One,1,1770374862
+user_20,To Kill a Mockingbird,2,1770522942
+user_32,1984,5,1770445187
+user_28,Deep Work,4,1770437924
+user_39,Atomic Habits,5,1770440207
+user_35,The Alchemist,4,1770539326
+user_14,1984,5,1770485119
+user_17,Rich Dad Poor Dad,5,1770401933
+user_15,Atomic Habits,1,1770388618
+user_35,To Kill a Mockingbird,3,1770496434
+user_40,The Psychology of Money,5,1770448019
+user_1,The Psychology of Money,2,1770437086
+user_2,Deep Work,5,1770369054
+user_27,Atomic Habits,3,1770525628
+user_21,The Alchemist,4,1770359665
+user_12,Ikigai,2,1770363410
+user_37,Harry Potter,1,1770539962
+user_19,Atomic Habits,2,1770452807
+user_18,Zero to One,2,1770444516
+user_11,To Kill a Mockingbird,2,1770361244
+user_17,Deep Work,5,1770419917
+user_3,Ikigai,2,1770491422
+user_2,1984,5,1770382724
+user_4,The Hobbit,5,1770406331
+user_31,Ikigai,2,1770491732
+user_25,Zero to One,1,1770409690
+user_3,Rich Dad Poor Dad,5,1770479065
+user_25,Think and Grow Rich,1,1770479526
+user_30,Harry Potter,3,1770478499
+user_18,Think and Grow Rich,4,1770495950
+user_13,The Hobbit,5,1770522218
+user_40,Ikigai,3,1770429695
+user_36,Think and Grow Rich,1,1770489123
+user_5,Deep Work,4,1770448712
+user_33,Harry Potter,2,1770534444
+user_32,Zero to One,1,1770507683
+user_35,The Alchemist,3,1770391235
+user_16,1984,1,1770474958
+user_35,Atomic Habits,1,1770422193
+user_30,Zero to One,1,1770481964
+user_24,Harry Potter,1,1770508049
+user_24,Think and Grow Rich,4,1770455594
+user_36,The Hobbit,4,1770409535
+user_24,Think and Grow Rich,4,1770459155
+user_3,To Kill a Mockingbird,3,1770456003
+user_30,Zero to One,3,1770370834
+user_15,To Kill a Mockingbird,4,1770436981
+user_10,Atomic Habits,3,1770345618
+user_18,To Kill a Mockingbird,5,1770500560
+user_36,Zero to One,4,1770393416
+user_28,Ikigai,4,1770506410
+user_35,The Psychology of Money,1,1770500008
+user_10,Think and Grow Rich,4,1770442363
+user_10,Rich Dad Poor Dad,3,1770533043
+user_29,1984,1,1770357113
+user_39,Rich Dad Poor Dad,4,1770541452
+user_12,To Kill a Mockingbird,4,1770434192
+user_27,Ikigai,2,1770517074
+user_35,The Alchemist,3,1770463690
+user_29,Harry Potter,1,1770454051
+user_39,Atomic Habits,1,1770410163
+user_6,Zero to One,5,1770486154
+user_27,The Hobbit,2,1770527761
+user_39,Atomic Habits,4,1770421868
+user_14,Zero to One,3,1770377696
+user_27,To Kill a Mockingbird,3,1770481532
+user_14,The Alchemist,1,1770499869
+user_37,Harry Potter,4,1770434924
+user_37,The Psychology of Money,2,1770512365
+user_9,The Hobbit,1,1770538975
+user_16,Harry Potter,3,1770531685
+user_17,The Hobbit,1,1770360265
+user_36,The Alchemist,3,1770482007
+user_31,Ikigai,4,1770363096
+user_25,Rich Dad Poor Dad,4,1770366047
+user_15,1984,2,1770494893
+user_10,The Psychology of Money,1,1770454732
+user_35,The Psychology of Money,3,1770435687
+user_28,Harry Potter,3,1770402730
+user_4,Atomic Habits,1,1770468968
+user_39,The Hobbit,3,1770344668
+user_25,Think and Grow Rich,5,1770363254
+user_34,Atomic Habits,1,1770433878
+user_18,Atomic Habits,4,1770473763
+user_2,1984,1,1770469199
+user_38,Deep Work,1,1770516600
+user_18,Rich Dad Poor Dad,3,1770539862
+user_21,Ikigai,5,1770515095
+user_17,Atomic Habits,2,1770381504
+user_37,The Psychology of Money,4,1770426382
+user_10,Harry Potter,5,1770527181
+user_5,To Kill a Mockingbird,3,1770408383
+user_40,Harry Potter,2,1770531384
+user_25,Think and Grow Rich,2,1770493991
+user_18,The Hobbit,4,1770435829
+user_21,To Kill a Mockingbird,1,1770429123
+user_39,Rich Dad Poor Dad,2,1770355149
+user_18,Think and Grow Rich,1,1770516598
+user_36,Rich Dad Poor Dad,5,1770378020
+user_4,Think and Grow Rich,2,1770529104
+user_29,The Hobbit,1,1770373253
+user_38,Atomic Habits,5,1770394010
+user_8,Harry Potter,5,1770479893
+user_28,Deep Work,5,1770526225
+user_33,The Hobbit,4,1770486512
+user_12,Ikigai,5,1770416786
+user_28,To Kill a Mockingbird,1,1770418980
+user_2,Atomic Habits,5,1770465116
+user_17,Think and Grow Rich,1,1770439072
+user_10,The Alchemist,3,1770437155
+user_34,The Alchemist,5,1770535339
+user_2,Rich Dad Poor Dad,4,1770349301
+user_25,1984,4,1770362888
+user_24,Deep Work,3,1770512942
+user_37,Ikigai,2,1770386753
+user_13,The Alchemist,4,1770510045
+user_39,1984,1,1770358993
+user_11,Harry Potter,2,1770428518
+user_28,The Psychology of Money,5,1770384630
+user_18,Harry Potter,5,1770355470
+user_20,To Kill a Mockingbird,1,1770410562
+user_32,Zero to One,4,1770442879
+user_8,Deep Work,1,1770463412
+user_34,Rich Dad Poor Dad,1,1770421251
+user_5,Think and Grow Rich,5,1770426026
+user_3,The Psychology of Money,2,1770371218
+user_11,To Kill a Mockingbird,4,1770496534
+user_24,The Alchemist,4,1770471562
+user_24,The Hobbit,5,1770426660
+user_15,Think and Grow Rich,5,1770388720
+user_28,The Hobbit,2,1770399978
+user_25,The Psychology of Money,2,1770473331
+user_10,Atomic Habits,5,1770483746
+user_34,The Alchemist,1,1770345170
+user_22,Zero to One,1,1770366522
+user_14,The Alchemist,5,1770472908
+user_25,Think and Grow Rich,5,1770381362
+user_9,1984,5,1770519050
+user_10,Zero to One,5,1770437482
+user_6,Harry Potter,5,1770500389
+user_28,Harry Potter,1,1770343912
+user_35,Atomic Habits,4,1770370264
+user_35,Atomic Habits,2,1770457852
+user_9,Atomic Habits,5,1770388043
+user_6,Deep Work,1,1770516274
+user_26,Think and Grow Rich,1,1770423385
+user_29,Rich Dad Poor Dad,5,1770518997
+user_36,Think and Grow Rich,2,1770348510
+user_5,1984,3,1770507893
+user_14,Rich Dad Poor Dad,2,1770470371
+user_5,Ikigai,4,1770487578
+user_26,To Kill a Mockingbird,4,1770398831
+user_22,Ikigai,4,1770457049
+user_11,Rich Dad Poor Dad,4,1770400210
+user_17,Zero to One,3,1770523652
+user_30,The Psychology of Money,2,1770486193
+user_34,Deep Work,3,1770483194
+user_33,Zero to One,2,1770436865
+user_29,Think and Grow Rich,2,1770384443
+user_26,The Alchemist,4,1770429709
+user_5,Zero to One,3,1770437667
+user_38,The Alchemist,1,1770461413
+user_20,The Psychology of Money,4,1770363665
+user_26,Think and Grow Rich,4,1770354825
+user_16,Rich Dad Poor Dad,1,1770504855
+user_25,The Alchemist,5,1770437373
+user_8,Atomic Habits,4,1770535840
+user_35,1984,5,1770434682
+user_10,Ikigai,5,1770529255
+user_36,Rich Dad Poor Dad,1,1770366516
+user_23,To Kill a Mockingbird,2,1770488457
+user_13,Rich Dad Poor Dad,5,1770401649
+user_26,The Psychology of Money,5,1770341776
+user_30,Think and Grow Rich,5,1770534317
+user_39,Think and Grow Rich,2,1770383417
